@@ -11,7 +11,7 @@ public class HomePage {
         JLabel nameLabel = new JLabel("Student Name:");
         JLabel courseLabel = new JLabel("Course:");
 
-        JLabel nameValue = new JLabel("Don Ferrida D");
+        JLabel nameValue = new JLabel("Jeba Samlin I");
         JLabel courseValue = new JLabel("Information Technology");
 
         JButton logoutBtn = new JButton("Logout");
